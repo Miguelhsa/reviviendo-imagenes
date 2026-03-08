@@ -15,6 +15,9 @@ backend/.env
 #Streamlit secrets
 frontend/.streamlit/secrets.toml
 
+#Temp files
+backend/temp/
+
 #IDE
 .vscode/
 .idea/

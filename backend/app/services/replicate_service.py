@@ -2,7 +2,7 @@ import os
 import replicate
 from dotenv import load_dotenv
 
-load_dotenv("backed/.env")
+load_dotenv("backend/.env")
 
 class ReplicateService:
     def __init__(self):

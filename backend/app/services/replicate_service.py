@@ -7,14 +7,9 @@ load_dotenv("backend/.env")  # Cargamos las variables de entorno desde el archiv
 
 
 class ReplicateService:
-
-
     def __init__(self):
-
         self.cliente = replicate.Client(
-
             api_token=os.getenv("REPLICATE_API_TOKEN")
-
         )
 
     def colorize_image(self, image_path: str) -> str:
